@@ -12,5 +12,6 @@ Matt Kennard - [**The Racket**](http://web.archive.org/web/20260305113921/https:
 Peter Gelderloos - [**They Will Beat the Memory Out Of Us**](http://web.archive.org/web/20260113182257/https://www.cca-glasgow.com/programme/they-will-beat-the-memory-out-of-us) - 03/03/2025  
 Neda Genova et al - [**Post-Communist Grounds**](http://web.archive.org/web/20260211072419/https://www.cca-glasgow.com/programme/post-communist-grounds-in-search-of-the-commons) - 09/10/2025  
 Kate Wilson - [**Disclosure: Unravelling the Spycops Files**](http://web.archive.org/web/20260311153210/https://www.cca-glasgow.com/programme/disclosure-unravelling-the-spycops-files) - 28/11/2025  
-Chris Rossdale - [**Resisting Militarism**](http://web.archive.org/web/20260117132455/https://www.cca-glasgow.com/programme/resisting-militarism) - 10/01/2026 - Ingeborg Bachmann - Malina - reading group with Victoria Wang - 09/10/2026  
+Chris Rossdale - [**Resisting Militarism**](http://web.archive.org/web/20260117132455/https://www.cca-glasgow.com/programme/resisting-militarism) - 10/01/2026  
+Ingeborg Bachmann - Malina - reading group with Victoria Wang - 09/10/2026  
 Koshka Duff - The Criminal is Political - 19/12/2026  
